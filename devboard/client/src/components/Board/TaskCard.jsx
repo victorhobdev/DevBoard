@@ -638,7 +638,7 @@ const TaskCard = ({
                 <span
                   title={`${actualPomodoros} of ${estimatedPomodoros} sessions completed`}
                   className={`inline-flex items-center gap-1 ${
-                    actualPomodoros >= estimatedPomodoros ? "text-emerald-400 font-medium" : "text-zinc-400"
+                    actualPomodoros >= estimatedPomodoros ? "text-emerald-600 font-medium" : "text-zinc-600"
                   }`}
                 >
                   <TimerIcon className="w-2.5 h-2.5 text-zinc-500" />
@@ -678,7 +678,7 @@ const TaskCard = ({
 
               {/* Estimate badge */}
               {task.estimate && !estimatedPomodoros && (
-                <span className="inline-flex items-center gap-1 text-zinc-400">
+                <span className="inline-flex items-center gap-1 text-zinc-600">
                   <ClockIcon className="w-2.5 h-2.5 text-zinc-500" />
                   <span>{task.estimate}</span>
                 </span>
@@ -696,7 +696,7 @@ const TaskCard = ({
 
               {/* Age / Stale warning */}
               {isStale && (
-                <span className="text-amber-400 font-medium">stale</span>
+                <span className="text-amber-700 bg-amber-50 border border-amber-200 px-1 py-0.5 rounded font-medium">stale</span>
               )}
             </div>
 
